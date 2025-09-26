@@ -12,18 +12,24 @@ export default function Home() {
           height={38}
           priority
         />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+        <div className="space-y-3 text-center sm:text-left">
+          <h1 className="text-2xl font-semibold">Welcome</h1>
+          <p className="text-gray-600">Use the links below to test authentication and Classroom API.</p>
+          <div className="flex gap-3">
+            <a
+              href="/login"
+              className="rounded-md bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 text-sm font-medium"
+            >
+              Go to Login
+            </a>
+            <a
+              href="/classroom"
+              className="rounded-md border border-gray-300 hover:bg-gray-50 text-gray-800 px-4 py-2 text-sm font-medium bg-white"
+            >
+              Go to Classroom
+            </a>
+          </div>
+        </div>
 
         <div className="flex gap-4 items-center flex-col sm:flex-row">
           <a
